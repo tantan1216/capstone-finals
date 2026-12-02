@@ -4,6 +4,3 @@ __pycache__/
 .pytest_cache/
 static/images/candidates/*
 !static/images/candidates/.gitkeep
-
-# Local Netlify folder
-.netlify
